@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+    <title>Document</title>
+    <style>
+        .spinner{
+            position: fixed;
+            left: 0;
+            top: 0;
+            height: 100vh;
+            width: 100%;
+            text-align: center;
+            align-content: center;
+            background: rgba(255, 255, 255, 0.7);
+
+            
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="row mt-2">
+            <div class="col-md-6 offset-md-3 mb-2">
+                <div class="card">
+                    <form id="ProductForm">
+                        <h2 class="text-center">Product Form</h2>
+                        <div class="card-body">
+
+                        <div class="form-group">
+                            <label for="title">Title</label>
+                            <input required type="text" class="form-control" id="title">
+                        </div>
+                        <div class="form-group">
+                            <label for="images">Images</label>
+                            <input required type="text" class="form-control" id="images">
+                        </div>
+                        <div class="form-group">
+                            <label for="price">Price</label>
+                            <input required type="text" class="form-control" id="price">
+                        </div>
+                        <div class="form-group">
+                            <label for="description">Description</label>
+                            <input required type="text" class="form-control" id="description">
+                        </div>
+                        <div class="form-group">
+                            <label for="rating">Rating</label>
+                            <select name="" id="rating" class="form-control">
+                                <option value="1">1</option>
+                                <option value="2">2</option>
+                                <option value="3">3</option>
+                                <option value="4">4</option>
+                                <option value="5">5</option>
+                                <option value="6">6</option>
+                                <option value="7">7</option>
+                                <option value="8">8</option>
+                                <option value="9">9</option>
+                                <option value="10">10</option>
+                            </select>
+                        </div>
+                        <button id="addprobtn" class="btn btn-outline-primary btn-block">Add Product</button>
+                        <button type="button" id="updateprobtn" class="btn btn-block btn-outline-primary d-none ">Update Product</button>
+                        </div>
+                        
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="row" id="productcontainer">
+
+        </div>
+    </div>
+    <div class="spinner d-none" id="spinner">
+        <div class="spinner-border" role="status">
+  <span class="sr-only"></span>
+</div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="./assets/js/app.js"></script>
+</body>
+</html>
